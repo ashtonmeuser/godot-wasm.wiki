@@ -18,7 +18,6 @@
 </p>
 
 ## Table of Contents
-1. [Home]()
 1. [Getting Started]()
 1. [FAQs]()
 1. [Examples]()
