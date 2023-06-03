@@ -26,7 +26,7 @@
 
 ## About Godot Wasm
 
-Godot Wasm provides a [WebAssembly](https://webassembly.org/) (often referred to as Wasm) runtime embedded in Godot. Wasm modules are extremely fast, safe & sandboxed, and compilable from a wide variety of programming languages! For more information on WebAssembly and its potential uses in relation to a game engine, see [Frequently Asked Questions](). Using Godot Wasm, you can interact with Wasm modules from GDScript.
+Godot Wasm provides a [WebAssembly](https://webassembly.org/) (often referred to as Wasm) runtime embedded in Godot. Wasm modules are extremely fast, safe & sandboxed, and compilable from a wide variety of programming languages! For more information on WebAssembly and its potential uses in relation to a game engine, see [Frequently Asked Questions](FAQs). Using Godot Wasm, you can interact with Wasm modules from GDScript.
 
 Godot Wasm also includes a basic subset of [WASI](https://wasi.dev/) bindings to provide conveniences like printing, cryptographically-secure random number generation, access to system clock, etc.
 
