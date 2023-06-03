@@ -32,7 +32,7 @@ Godot Wasm also includes a basic subset of [WASI](https://wasi.dev/) bindings to
 
 ## Compatibility
 
-Godot Wasm runs in any Godot context you'd like! That includes Godot 4.x GDExtension addon, Godot 4.x module, Godot 3.x GDNative, or Godot 3.x module. For more information on the different installation methods, see [Getting Started]() and [FAQs]().
+Godot Wasm runs in any Godot context you'd like! That includes Godot 4.x GDExtension addon, Godot 4.x module, Godot 3.x GDNative, or Godot 3.x module. For more information on the different installation methods, see [Getting Started]() and [FAQs](FAQs).
 
 Projects built with Godot Wasm are exportable to Windows, macOS, and Linux.
 
