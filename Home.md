@@ -1,5 +1,3 @@
-# Godot Wasm
-
 <p align="center">
   <a href="https://wasmer.io" target="_blank" rel="noopener noreferrer">
     <img width="200" src="https://raw.githubusercontent.com/ashtonmeuser/godot-wasm/master/media/Icon.png" alt="Wasmer logo">
