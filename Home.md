@@ -16,8 +16,8 @@
 </p>
 
 ## Table of Contents
-1. [Getting Started]()
-1. [FAQs]()
+1. [Getting Started](Getting-Started)
+1. [FAQs](FAQs)
 1. [Examples]()
 1. [Benchmarks]()
 1. [Class Documentation]()
