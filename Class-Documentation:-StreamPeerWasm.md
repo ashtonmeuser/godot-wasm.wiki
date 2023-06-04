@@ -2,11 +2,11 @@
 
 **Inherits:** [StreamPeer](https://docs.godotengine.org/en/stable/classes/class_streampeer.html)
 
-Interaction directly with exported WebAssembly module memory.
+Interact directly with exported WebAssembly module memory.
 
 ## Description
 
-Interaction directly with exported WebAssembly module memory.
+Interact directly with exported WebAssembly module memory.
 
 ## Methods
 
