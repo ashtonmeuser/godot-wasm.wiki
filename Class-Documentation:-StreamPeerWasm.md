@@ -13,7 +13,7 @@ Interaction directly with exported WebAssembly module memory.
 Return | Method
 --|--
 [StreamPeerWasm](Class-Documentation%3A-StreamPeerWasm) | [seek](https://github.com/ashtonmeuser/godot-wasm/wiki/Class-Documentation:-StreamPeerWasm#streampeerwasm-seek--int-p_pos-) ( [int](https://docs.godotengine.org/en/stable/classes/class_int.html) p_pos )
-[int](https://docs.godotengine.org/en/stable/classes/class_int.html) | [get_position]() ()
+[int](https://docs.godotengine.org/en/stable/classes/class_int.html) | [get_position](https://github.com/ashtonmeuser/godot-wasm/wiki/Class-Documentation:-StreamPeerWasm#int-get_position-) ()
 
 ## Method Descriptions
 
