@@ -49,4 +49,4 @@ Godot Wasm supports a rich feature set of Wasm capabilities.
 - Raw access to Wasm module exported memory
 - Limit WASI system access via permissions
 
-For more Godot Wasm features on the horizon, see the [Project Roadmap]().
+For more Godot Wasm features on the horizon, see the [Project Roadmap](Project-Roadmap).
