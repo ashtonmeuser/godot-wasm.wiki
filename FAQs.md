@@ -21,7 +21,7 @@ There are many reasons why you'd want the ability to run Wasm in Godot and inter
 - **Use (almost) any language!** You can create a WebAssembly module from any compatible language e.g. Rust, Go, AssemblyScript. This provides the ability to use existing libraries for these languages.
 - **Safe & sandboxed.** Securely run untrusted mods. Because WebAssembly is sandboxed, you can run Wasm modules from untruisted sources without risking your users' safety. This opens the door for zero-trust mods and plugins for your Godot project.
 - **Compile once, run everywhere.** Wasm is a portable binary format meaning there's no need to compile binaries for Windows x86, Windows x64, macOS ARM, macOS x86, Linux, etc. separately.
-- **Raw speed!** WebAssembly runs incredibly fast. This is particularly apparent when compared to Godot's high-level GDScript. Compute-heavy operations would be an ideal task to hand off to Wasm. See [benchmarks]() for a comparison.
+- **Raw speed!** WebAssembly runs incredibly fast. This is particularly apparent when compared to Godot's high-level GDScript. Compute-heavy operations may be ideal tasks to hand off to Wasm. See [benchmarks]() for a comparison.
 
 ## How Do I Build a Wasm Module?
 
