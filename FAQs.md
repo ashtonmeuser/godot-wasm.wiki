@@ -29,7 +29,7 @@ There are many ways in which to build a Wasm modules and many programming langua
 
 Mozilla provides a [great guide](https://hacks.mozilla.org/2017/02/creating-and-working-with-webassembly-modules/) on getting started building Wasm modules. For some concrete examples of building a module from a variety of languages, see [here](https://github.com/ashtonmeuser/wasm-languages).
 
-## Do I Export My Project?
+## How Do I Export My Project?
 
 Godot Wasm can be exported to Windows, macOS, and Linux.
 
