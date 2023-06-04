@@ -27,3 +27,5 @@ This method returns the `SteamPeerWasm` and can therefore be chained e.g. `wasm.
 
 The current memory offset of the [StreamPeer](https://docs.godotengine.org/en/stable/classes/class_streampeer.html).
 Can be set using [seek](https://github.com/ashtonmeuser/godot-wasm/wiki/Class-Documentation:-StreamPeerWasm#streampeerwasm-seek--int-p_pos-).
+Note that this position is advanced by reading from or writing to memory using any of the familiar [StreamPeer](https://docs.godotengine.org/en/stable/classes/class_streampeer.html) methods.
+For example, writing an integer using [`put_64()`](https://docs.godotengine.org/en/stable/classes/class_streampeer.html#class-streampeer-method-put-64) will advance the position by eight bytes (64 bits).
