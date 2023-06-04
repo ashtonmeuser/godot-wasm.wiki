@@ -18,11 +18,11 @@
 ## Table of Contents
 1. [Getting Started](Getting-Started)
 1. [FAQs](FAQs)
-1. [Examples]()
-1. [Benchmarks]()
-1. [Class Documentation]()
-1. [Development]()
-1. [Project Roadmap]()
+1. [Examples](Examples)
+1. [Benchmarks](Benchmarks)
+1. [Class Documentation](Class-Documentation)
+1. [Development](Development)
+1. [Project Roadmap](Project-Roadmap)
 
 ## About Godot Wasm
 
@@ -32,7 +32,7 @@ Godot Wasm also includes a basic subset of [WASI](https://wasi.dev/) bindings to
 
 ## Compatibility
 
-Godot Wasm runs in any Godot context you'd like! That includes Godot 4.x GDExtension addon, Godot 4.x module, Godot 3.x GDNative, or Godot 3.x module. For more information on the different installation methods, see [Getting Started]() and [FAQs](FAQs).
+Godot Wasm runs in any Godot context you'd like! That includes Godot 4.x GDExtension addon, Godot 4.x module, Godot 3.x GDNative, or Godot 3.x module. For more information on the different installation methods, see [Getting Started](Getting-Started) and [FAQs](FAQs).
 
 Projects built with Godot Wasm are exportable to Windows, macOS, and Linux.
 
