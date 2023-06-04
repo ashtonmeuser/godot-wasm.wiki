@@ -35,6 +35,8 @@ Godot Wasm can be exported to Windows, macOS, and Linux.
 
 Once Godot Wasm has been installed, you can export your Godot project as you typically might. For macOS exports using the GDExtension/GDNative addon, you'll have to disable library validation in Project → Export → Options. Finally, if you're including Wasm binaries in your project, you'll need to mark these for inclusion in your export by adding `*.wasm` in Project → Export → Resources.
 
+For those building Godot Wasm as a Godot module, ensure you're using the export template that you compiled yourself following the [official guides](https://docs.godotengine.org/en/stable/contributing/development/compiling/index.html).
+
 ## What Runtime Does Godot Wasm Use?
 
 Godot Wasm uses [Wasmer](https://wasmer.io/) as the underlying WebAssembly runtime. Godot Wasm interfaces with Wasmer via the [Wasm C API](https://github.com/WebAssembly/wasm-c-api) meaning that swapping out the runtime for another that supports this API e.g. [Wasmtime](https://wasmtime.dev/) is theoretically possible, although untested.
