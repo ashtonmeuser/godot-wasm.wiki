@@ -25,7 +25,7 @@ There are many reasons why you'd want the ability to run Wasm in Godot and inter
 
 ## How Do I Build a Wasm Module?
 
-There are many ways in which to build a Wasm modules and many programming languages from which to compile. See [Awesome Wasm Langs](https://github.com/appcypher/awesome-wasm-langs) for an idea of the breadth of Wasm support.
+There are many ways in which to build a Wasm module and many programming languages from which to compile. See [Awesome Wasm Langs](https://github.com/appcypher/awesome-wasm-langs) for an idea of the breadth of Wasm support.
 
 Mozilla provides a [great guide](https://hacks.mozilla.org/2017/02/creating-and-working-with-webassembly-modules/) on getting started building Wasm modules. For some concrete examples of building a module from a variety of languages, see [here](https://github.com/ashtonmeuser/wasm-languages).
 
