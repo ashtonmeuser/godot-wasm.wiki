@@ -51,4 +51,4 @@ Once installed in a Godot project, the Godot Wasm class can be accessed via `Was
 1. Define an array containing the arguments to be supplied to your exported Wasm module function via `var args = [1, 2]`. Ensure the number of arguments and argument types match those expected by the exported Wasm module function.
 1. Call a function exported by your Wasm module via `wasm.function("YOUR_FUNCTION_NAME", args)` replacing `YOUR_FUNCTION_NAME` with the name of the exported Wasm module function.
 
-For more practical examples, see [examples](Examples).
+For more practical examples, see [Examples](Examples).
