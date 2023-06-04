@@ -12,7 +12,7 @@ Interaction directly with exported WebAssembly module memory.
 
 Return | Method
 --|--
-[StreamPeerWasm](Class-Documentation%3A-StreamPeerWasm) | [seek]() ( [int](https://docs.godotengine.org/en/stable/classes/class_int.html) p_pos )
+[StreamPeerWasm](Class-Documentation%3A-StreamPeerWasm) | [seek](https://github.com/ashtonmeuser/godot-wasm/wiki/Class-Documentation:-StreamPeerWasm#streampeerwasm-seek--int-p_pos-) ( [int](https://docs.godotengine.org/en/stable/classes/class_int.html) p_pos )
 [int](https://docs.godotengine.org/en/stable/classes/class_int.html) | [get_position]() ()
 
 ## Method Descriptions
@@ -26,4 +26,4 @@ This method returns the `SteamPeerWasm` and can therefore be chained e.g. `wasm.
 ### [int](https://docs.godotengine.org/en/stable/classes/class_int.html) get_position ()
 
 The current memory offset of the [StreamPeer](https://docs.godotengine.org/en/stable/classes/class_streampeer.html).
-Can be set using [seek]().
+Can be set using [seek](https://github.com/ashtonmeuser/godot-wasm/wiki/Class-Documentation:-StreamPeerWasm#streampeerwasm-seek--int-p_pos-).
