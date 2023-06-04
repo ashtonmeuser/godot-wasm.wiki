@@ -12,7 +12,7 @@ At a high-level, the following steps must be completed to run a Wasm module.
 1. Compile the bytecode (via `Wasm.compile()`)
 1. Instantiate the module (via `Wasm.instantiate()`)
 
-Note that a convenience method, `Wasm.load()`, is provided to combine the above steps into a single method call.
+A convenience method, `Wasm.load()`, is provided to combine the above steps into a single method call.
 
 The `Wasm` class holds a reference to an instantiated Wasm modules memory accessible via the [StreamPeerWasm](Class-Documentation%3A-StreamPeerWasm) class.
 
@@ -74,7 +74,7 @@ Equivalent to calling [compile](https://github.com/ashtonmeuser/godot-wasm/wiki/
 ### [Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html) inspect ()
 
 Inspect the imports, exports, and memories of a compiled Wasm module.
-Note that this may be called before instantiating a module and may even inform the imports provided [instantiate](https://github.com/ashtonmeuser/godot-wasm/wiki/Class-Documentation:-Wasm#error-instantiate--dictionary-imports-).
+Note that this may be called after compiling but before instantiating a module and may even inform the imports provided [instantiate](https://github.com/ashtonmeuser/godot-wasm/wiki/Class-Documentation:-Wasm#error-instantiate--dictionary-imports-).
 
 ### [Variant](https://docs.godotengine.org/en/stable/classes/class_variant.html#class-variant) global ( [String](https://docs.godotengine.org/en/stable/classes/class_string.html) name )
 
