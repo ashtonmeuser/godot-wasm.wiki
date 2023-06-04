@@ -14,7 +14,7 @@ At a high-level, the following steps must be completed to run a Wasm module.
 
 Note that a convenience method, `Wasm.load()`, is provided to combine the above steps into a single method call.
 
-The `Wasm` class holds a reference to an instantiated Wasm modules memory accessible via the [`StreamPeerWasm` class]().
+The `Wasm` class holds a reference to an instantiated Wasm modules memory accessible via the [`StreamPeerWasm`](Class-Documentation:-StreamPeerWasm) class.
 
 ## Overview
 
