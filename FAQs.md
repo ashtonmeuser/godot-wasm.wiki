@@ -12,14 +12,14 @@ Additionally, WebAssembly's sandboxed model means that you can run untrusted bin
 
 [WASI](https://wasi.dev/) (WebAssembly System Interface) provides a POSIX-like interface definition that allows WebAssembly modules to interact with the machine on which they're being run (the host). Without WASI, WebAssembly modules have no way to access simple host features available outside of the Wasm VM like printing to to STDOUT, file access, cryptographicly-secure random number generation, system clock time, etc.
 
-Godot Wasm implements a basic subset of these interfaces to extend the abilities of Wasm modules running in Godot. However, to promote security, not all interfaces are provided by Godot Wasm be default. If you need to support a new WASI behaviour, you're free to do so via the imports you provide to a Wasm module when instantiating via Godot Wasm's `Wasm.instantiate()` method.
+Godot Wasm implements a basic subset of these interfaces to extend the abilities of Wasm modules running in Godot. However, to promote security, not all interfaces are provided by Godot Wasm by default. If you need to support a new WASI behaviour, you're free to do so via the imports you provide to a Wasm module when instantiating via Godot Wasm's `Wasm.instantiate()` method. The default behaviours for default WASI functions may also be overridden by explicitly providing the relevant import.
 
 ## Why Would I Use Wasm in Godot?
 
 There are many reasons why you'd want the ability to run Wasm in Godot and interact with it via GDScript!
 
 - **Use (almost) any language!** You can create a WebAssembly module from any compatible language e.g. Rust, Go, AssemblyScript. This provides the ability to use existing libraries for these languages.
-- **Safe & sandboxed.** Securely run untrusted mods. Because WebAssembly is sandboxed, you can run Wasm modules from untruisted sources without risking your users' safety. This opens the door for zero-trust mods and plugins for your Godot project.
+- **Safe & sandboxed.** Securely run untrusted mods and extensions. Because WebAssembly is sandboxed, you can run Wasm modules from untrusted sources without risking your users' safety. This opens the door for zero-trust mods and plugins for your Godot project.
 - **Compile once, run everywhere.** Wasm is a portable binary format meaning there's no need to compile binaries for Windows x86, Windows x64, macOS ARM, macOS x86, Linux, etc. separately.
 - **Raw speed!** WebAssembly runs incredibly fast. This is particularly apparent when compared to Godot's high-level GDScript. Compute-heavy operations may be ideal tasks to hand off to Wasm. See [benchmarks]() for a comparison.
 
@@ -33,7 +33,7 @@ Mozilla provides a [great guide](https://hacks.mozilla.org/2017/02/creating-and-
 
 Godot Wasm can be exported to Windows, macOS, and Linux.
 
-Once Godot Wasm has been installed, you can export your Godot project as you typically might. For macOS exports, you'll have to disable library validation in Project → Export → Options. Finally, if you're including Wasm binaries in your project, you'll need to mark these for inclusion in your export by adding `*.wasm` in Project → Export → Resources.
+Once Godot Wasm has been installed, you can export your Godot project as you typically might. For macOS exports using the GDExtension/GDNative addon, you'll have to disable library validation in Project → Export → Options. Finally, if you're including Wasm binaries in your project, you'll need to mark these for inclusion in your export by adding `*.wasm` in Project → Export → Resources.
 
 ## What Runtime Does Godot Wasm Use?
 
