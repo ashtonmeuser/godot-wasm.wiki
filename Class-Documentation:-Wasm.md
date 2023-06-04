@@ -16,9 +16,7 @@ Note that a convenience method, `Wasm.load()`, is provided to combine the above 
 
 The `Wasm` class holds a reference to an instantiated Wasm modules memory accessible via the [StreamPeerWasm](Class-Documentation%3A-StreamPeerWasm) class.
 
-## Overview
-
-### Properties
+## Properties
 
 Type | Property
 --|--
@@ -26,7 +24,7 @@ Type | Property
 [StreamPeerWasm](Class-Documentation%3A-StreamPeerWasm) | [stream](https://github.com/ashtonmeuser/godot-wasm/wiki/Class-Documentation:-Wasm#streampeerwasm-stream)
 
 
-### Methods
+## Methods
 
 Return | Method
 --|--
