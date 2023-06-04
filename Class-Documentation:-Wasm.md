@@ -14,7 +14,7 @@ At a high-level, the following steps must be completed to run a Wasm module.
 
 Note that a convenience method, `Wasm.load()`, is provided to combine the above steps into a single method call.
 
-The `Wasm` class holds a reference to an instantiated Wasm modules memory accessible via the [`StreamPeerWasm`](Class-Documentation:-StreamPeerWasm) class.
+The `Wasm` class holds a reference to an instantiated Wasm modules memory accessible via the [`StreamPeerWasm`](Class-Documentation%3A-StreamPeerWasm) class.
 
 ## Overview
 
@@ -23,7 +23,7 @@ The `Wasm` class holds a reference to an instantiated Wasm modules memory access
 Type | Property
 --|--
 [Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html) | [permissions]()
-[StreamPeerWasm]() | [stream]()
+[StreamPeerWasm](Class-Documentation%3A-StreamPeerWasm) | [stream]()
 
 
 ### Methods
@@ -47,9 +47,9 @@ Return | Method
 
 WASI permissions for the `Wasm` instance.
 
-### [StreamPeerWasm]() stream
+### [StreamPeerWasm](Class-Documentation%3A-StreamPeerWasm) stream
 
-- [StreamPeerWasm]() get_stream ()
+- [StreamPeerWasm](Class-Documentation%3A-StreamPeerWasm) get_stream ()
 
 A [StreamPeer](https://docs.godotengine.org/en/stable/classes/class_streampeer.html)-like interface for interacting with the memory of an instantiated Wasm module.
 
