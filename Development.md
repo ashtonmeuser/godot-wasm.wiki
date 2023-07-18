@@ -1,5 +1,7 @@
 ## Build Godot Wasm
 
+These instructions describe the process of building the Godot Wasm GDExtension/GDNative addon. For building the Godot engine with Godot Wasm as a module, see [Installation](https://github.com/ashtonmeuser/godot-wasm/wiki/Getting-Started#godot-module).
+
 This is intended to aid in developing the Godot Wasm project; not simply using it in a Godot project.
 
 These instructions are tailored to UNIX machines.
