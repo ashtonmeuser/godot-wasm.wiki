@@ -4,8 +4,8 @@
   </a>
 </p>
 <p align="center">
-  <a href="https://github.com/ashtonmeuser/godot-wasm/actions/workflows/build-addon.yml">
-    <img src="https://github.com/ashtonmeuser/godot-wasm/actions/workflows/build-addon.yml/badge.svg" alt="Build Status">
+  <a href="https://github.com/ashtonmeuser/godot-wasm/actions/workflows/addon.yml">
+    <img src="https://github.com/ashtonmeuser/godot-wasm/actions/workflows/addon.yml/badge.svg" alt="Addon Status">
   </a>
   <a href="https://github.com/ashtonmeuser/godot-wasm/blob/master/LICENSE">
     <img src="https://img.shields.io/github/license/ashtonmeuser/godot-wasm" alt="License">
@@ -19,6 +19,7 @@
 1. [Getting Started](Getting-Started)
 1. [FAQs](FAQs)
 1. [Examples](Examples)
+1. [Memory Operations](Memory-Operations)
 1. [Benchmarks](Benchmarks)
 1. [Class Documentation](Class-Documentation)
 1. [Development](Development)
