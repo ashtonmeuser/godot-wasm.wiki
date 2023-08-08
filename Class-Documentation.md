@@ -2,6 +2,6 @@
 
 Compile, instantiate, and interact with a WebAssembly module.
 
-## [StreamPeerWasm](Class-Documentation%3A-StreamPeerWasm)
+## [WasmMemory](Class-Documentation%3A-WasmMemory)
 
 Interact directly with exported WebAssembly module memory.
