@@ -14,7 +14,7 @@ Return | Method
 --|--
 [int](https://docs.godotengine.org/en/stable/classes/class_int.html) | [get_position](https://github.com/ashtonmeuser/godot-wasm/wiki/Class-Documentation:-WasmMemory#int-get_position-) ()
 [Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html) | [inspect](https://github.com/ashtonmeuser/godot-wasm/wiki/Class-Documentation:-WasmMemory#wasmmemory-inspect-) ()
-[Error](https://docs.godotengine.org/en/stable/classes/class_%40globalscope.html#enum-globalscope-error) | [grow](https://github.com/ashtonmeuser/godot-wasm/wiki/Class-Documentation:-WasmMemory#wasmmemory-inspect-) ( [int](https://docs.godotengine.org/en/stable/classes/class_int.html) pages )
+[Error](https://docs.godotengine.org/en/stable/classes/class_%40globalscope.html#enum-globalscope-error) | [grow](https://github.com/ashtonmeuser/godot-wasm/wiki/Class-Documentation:-WasmMemory#error-grow--int-pages-) ( [int](https://docs.godotengine.org/en/stable/classes/class_int.html) pages )
 [WasmMemory](Class-Documentation%3A-WasmMemory) | [seek](https://github.com/ashtonmeuser/godot-wasm/wiki/Class-Documentation:-WasmMemory#wasmmemory-seek--int-p_pos-) ( [int](https://docs.godotengine.org/en/stable/classes/class_int.html) p_pos )
 
 ## Method Descriptions
