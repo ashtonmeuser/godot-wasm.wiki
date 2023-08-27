@@ -8,6 +8,17 @@ The internal WasmMemory class mirrors the `seek()` and `get_position()` methods 
 
 Note that, as mentioned in Godot's  [StreamPeer documentation](https://docs.godotengine.org/en/stable/classes/class_streampeer.html#class-streampeer-method-put-string), writing strings via `put_string()` and `put_utf8_string()` will prepend four bytes containing the length of the string.
 
+## Imported Memory
+
+Often, a Wasm module will handle creating its own memory. In some cases, however, a module may require an imported memory. In this situation, an external standalone WasmMemory can be created. Before passing to the module to be instantiated, the memory should be sized correctly using the [`WasmMemory.grow`](https://github.com/ashtonmeuser/godot-wasm/wiki/Class-Documentation:-WasmMemory#error-grow--int-pages-). The external memory should be grown to at least the required size of your Wasm module's import memory. Finally, the external memory can be provided to the Wasm module as an import during instantiation as follows.
+
+```gdscript
+var memory = WasmMemory.new()
+memory.grow(100)
+var imports = { "memory": memory }
+var wasm = load_wasm("memory-import", imports)
+```
+
 ## Examples
 
 The [Wasm Test example project](https://github.com/ashtonmeuser/godot-wasm/tree/master/examples/wasm-test) tests many of the capabilities of the WasmMemory class and may provide some insight.
