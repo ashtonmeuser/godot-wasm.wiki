@@ -14,12 +14,12 @@ Alternatively, you can download the repository as a ZIP file and import manualy 
 
 Installation as a Godot module requires recompilation of the Godot engine.
 
-1. Clone or download the [Godot engine](https://github.com/godotengine/godot) following [this guide](https://docs.godotengine.org/en/3.5/development/compiling/getting_source.html).
+1. Clone or download the [Godot engine](https://github.com/godotengine/godot) following [this guide](https://docs.godotengine.org/en/4.0/contributing/development/compiling/getting_source.html).
 1. Download the Godot Wasm source via the [releases page](https://github.com/ashtonmeuser/godot-wasm/releases) or Code → Download ZIP on GitHub.
 1. Include the entire Godot Wasm directory within the *godot/modules* directory.
 1. Rename the Godot Wasm directory to *wasm*. All project files e.g. *SCsub* should now be in *godot/modules/wasm*.
 
-Recompile the Godot engine following [this guide](https://docs.godotengine.org/en/3.5/development/compiling/index.html#toc-devel-compiling). More information on custom Godot modules can be found in [this guide](https://docs.godotengine.org/en/3.5/development/cpp/custom_modules_in_cpp.html).
+Recompile the Godot engine following [this guide](https://docs.godotengine.org/en/4.0/contributing/development/compiling/index.html). More information on custom Godot modules can be found in [this guide](https://docs.godotengine.org/en/4.0/contributing/development/core_and_modules/custom_modules_in_cpp.html).
 
 Compiling the web/HTML5 export template is not yet supported (see [#18](https://github.com/ashtonmeuser/godot-wasm/issues/18)).
 
