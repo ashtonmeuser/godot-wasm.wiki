@@ -39,7 +39,7 @@ If you're building Godot Wasm as a Godot module, ensure you're using the export 
 
 ## What Runtime Does Godot Wasm Use?
 
-Godot Wasm uses [Wasmer](https://wasmer.io/) as the underlying WebAssembly runtime. Godot Wasm interfaces with Wasmer via the [Wasm C API](https://github.com/WebAssembly/wasm-c-api) meaning that swapping out the runtime for another that supports this API e.g. [Wasmtime](https://wasmtime.dev/) is theoretically possible, although untested.
+By default, Godot Wasm uses [Wasmer](https://wasmer.io/) as the underlying WebAssembly runtime. Optionally, [Wasmtime](https://wasmtime.dev/) can be used as the runtime (see [Runtime Options documentation](https://github.com/bytecodealliance/wasm-micro-runtime)). Godot Wasm interfaces with the runtime via the [Wasm C API](https://github.com/WebAssembly/wasm-c-api) meaning that swapping out the runtime for another that supports this API e.g. [Wasm Micro Runtime](https://github.com/bytecodealliance/wasm-micro-runtime) is theoretically possible, although untested.
 
 ## Why Doesn't Godot Wasm Support Web Exports?
 
