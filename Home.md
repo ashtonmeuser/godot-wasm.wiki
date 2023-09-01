@@ -1,7 +1,5 @@
 <p align="center">
-  <a href="https://wasmer.io" target="_blank" rel="noopener noreferrer">
-    <img width="200" src="https://raw.githubusercontent.com/ashtonmeuser/godot-wasm/master/media/Icon.png" alt="Wasmer logo">
-  </a>
+  <img width="200" src="https://raw.githubusercontent.com/ashtonmeuser/godot-wasm/master/media/Icon.png" alt="Godot Wasm Logo">
 </p>
 <p align="center">
   <a href="https://github.com/ashtonmeuser/godot-wasm/actions/workflows/addon.yml">
