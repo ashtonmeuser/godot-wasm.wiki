@@ -1,6 +1,6 @@
 Comparison of GDScript, GDNative, and Wasm (n=1000, p95). The following benchmarks were run on macOS 12.6.3, 16GB RAM, 2.8 GHz i7. The project was exported to avoid GDScript slowdown likely caused by performance monitoring. Speedup figures for both GDNative and Wasm are relative to GDScript. The benchmarks used are 1) a [DP Nth Fibonacci number](https://www.geeksforgeeks.org/program-for-nth-fibonacci-number/) and 2) a [Sieve of Atkin](https://www.geeksforgeeks.org/sieve-of-atkin/).
 
-Benchmark | GDScript | GDNative | WRT GDScript | Wasm | WRT GDScript
+Benchmark | GDScript | GDNative | GDNative<br/>Speedup<br/><sub>WRT GDScript</sub> | Wasm | Wasm<br/>Speedup<br/><sub>WRT GDScript</sub>
 --|--|--|--|--|--
 Fibonacci (index=20) | 6.0 µs | 1.0 µs | 6.0x | 4.0 µs | 1.5x
 Fibonacci (index=50) | 13.0 µs | 1.0 µs | 13.0x | 4.0 µs | 3.3x
