@@ -17,6 +17,7 @@
 1. [Getting Started](Getting-Started)
 1. [FAQs](FAQs)
 1. [Examples](Examples)
+1. [Imports & Exports](Imports-&-Exports)
 1. [Memory Operations](Memory-Operations)
 1. [WASI Support](WASI)
 1. [Benchmarks](Benchmarks)
