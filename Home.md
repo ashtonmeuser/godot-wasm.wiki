@@ -18,6 +18,7 @@
 1. [FAQs](FAQs)
 1. [Examples](Examples)
 1. [Memory Operations](Memory-Operations)
+1. [WASI Support](WASI)
 1. [Benchmarks](Benchmarks)
 1. [Class Documentation](Class-Documentation)
 1. [Development](Development)
