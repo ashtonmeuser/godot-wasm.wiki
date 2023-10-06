@@ -43,7 +43,7 @@ Once installed in a Godot project, the Godot Wasm class can be accessed via `Was
 1. Add the Wasm module to your Godot project.
 1. In GDScript, instantiate the `Wasm` class via `var wasm = Wasm.new()`.
 1. Load your Wasm module bytecode as follows replacing `YOUR_WASM_MODULE_PATH` with the path to your Wasm module e.g. *example.wasm*. The `Wasm.load()` method accepts a [PoolByteArray](https://docs.godotengine.org/en/stable/classes/class_poolbytearray.html) and a dictionary defining Wasm module imports. All imports should be satisfied and may differ with each Wasm module.
-    ```
+    ```gdscript
     var file = FileAccess.open("res://YOUR_WASM_MODULE_PATH", FileAccess.READ)
     var buffer = file.get_buffer(file.get_length())
     var imports = { "functions": { "index.callback": [self, "callback"] } } # Set imports according to Wasm module
@@ -51,7 +51,7 @@ Once installed in a Godot project, the Godot Wasm class can be accessed via `Was
     file.close()
     ```
     For Godot 3.x, file access works a little differently.
-    ```
+    ```gdscript
     var file = File.new()
     file.open("res://YOUR_WASM_MODULE_PATH", File.READ)
     var buffer = file.get_buffer(file.get_len())
