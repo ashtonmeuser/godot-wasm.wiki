@@ -22,3 +22,4 @@ Please feel free submit a PR or an [issue](https://github.com/ashtonmeuser/godot
 - [ ] Import globals
 - [ ] Export tables
 - [ ] WASI filesystem support
+- [ ] Module timeout (fuel and/or epoch based)
