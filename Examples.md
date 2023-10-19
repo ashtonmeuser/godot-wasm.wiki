@@ -2,6 +2,10 @@
 
 [Examples](https://github.com/ashtonmeuser/godot-wasm/tree/master/examples) are provided for both creating and consuming/using a Wasm module.
 
+To run an example project, you'll need to:
+1. Clone or download the repo.
+1. Open the example project in Godot.
+1. Install or build the Godot Wasm addon (see [Installation](https://github.com/ashtonmeuser/godot-wasm/wiki/Getting-Started#installation)).
 
 ### Running Examples on Windows
 
