@@ -14,6 +14,6 @@ These instructions are tailored to UNIX machines.
 1. Compress the addons directory via `zip -FSr addons.zip addons`. This allows the addon to be conveniently distributed and imported into Godot. This ZIP file can be imported directly into Godot (see [Installation](https://github.com/ashtonmeuser/godot-wasm#installation)).
 
 > **Note**
-> When building for Godot 3.x, use `target=release` instead of `target=template_release` in the instructions above.
+> When building for Godot 3.x, use `target=release` instead of `target=template_release` in the instructions above. Additionally, use `platform=osx` instead of `platform=macos` when building for macOS.
 
 If frequently iterating on the addon using a Godot project, it may help to create a symlink from the Godot project to the compiled addon via `ln -s RELATIVE_PATH_TO_ADDONS addons` from the root directory of your Godot project.
