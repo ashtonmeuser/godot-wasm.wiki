@@ -49,4 +49,6 @@ The source for the modules used in this example can be found [here](https://gith
 
 Integration tests for Godot Wasm. This is a good source for exploring the Godot Wasm API and possible usage patterns.
 
+The source code for WebAssembly modules used in integration tests is available [here](https://github.com/ashtonmeuser/godot-wasm-test).
+
 The project can be run either in the Godot editor or via command line with `GODOT_EXECUTABLE --headless --debug --path .` (replacing `GODOT_EXECUTABLE` with Godot executable for your platform.
