@@ -17,7 +17,7 @@ Please feel free submit a PR or an [issue](https://github.com/ashtonmeuser/godot
 - [x] WASI CLI argument support
 - [x] ~~WASI environment variable support~~ Stubbed out (emulate empty env)
 - [x] External memory
-- [ ] Automatically cast to 32-bit values
+- [x] Automatically cast to 32-bit values
 - [ ] Set export globals
 - [ ] Import globals
 - [ ] Export tables
