@@ -52,3 +52,7 @@ Integration tests for Godot Wasm. This is a good source for exploring the Godot 
 The source code for WebAssembly modules used in integration tests is available [here](https://github.com/ashtonmeuser/godot-wasm-test).
 
 The project can be run either in the Godot editor or via command line with `GODOT_EXECUTABLE --headless --debug --path .` (replacing `GODOT_EXECUTABLE` with Godot executable for your platform.
+
+## Doom Port
+
+An exploration of running and rendering an existing WebAssembly Doom port within Godot using the Godot Wasm addon. See [Porting Doom to Godot in 34 Lines of GDScript](https://github.com/ashtonmeuser/godot-wasm-doom).
