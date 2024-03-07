@@ -17,7 +17,7 @@
 1. [Benchmarks](Benchmarks)
 1. [Class Documentation](Class-Documentation)
 1. [Development](Development)
-1. [Exporting-Godot-Project](Exporting-Godot-Project)
+1. [Exporting Godot Project](Exporting-Godot-Project)
 1. [Project Roadmap](Project-Roadmap)
 
 ## About Godot Wasm
