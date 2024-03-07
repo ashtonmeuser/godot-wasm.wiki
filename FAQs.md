@@ -23,6 +23,14 @@ Additionally, WebAssembly's sandboxed model means that you can run untrusted bin
 
 Godot Wasm implements a basic subset of these interfaces to extend the abilities of Wasm modules running in Godot. However, to promote security, not all interfaces are provided by Godot Wasm by default. If you need to support a new WASI behaviour, you're free to do so via the imports you provide to a Wasm module when instantiating via Godot Wasm's `Wasm.instantiate()` method. The default behaviours for default WASI functions may also be overridden by explicitly providing the relevant import.
 
+## Can It Run Doom?
+<p align="center">
+<img width="688" alt="Screenshot 2024-03-06 at 7 54 13 PM" src="https://github.com/ashtonmeuser/godot-wasm/assets/7253863/15082050-c32f-42d3-9cdb-ddd361406159">
+</p>
+<p align="center">
+<a href="https://github.com/ashtonmeuser/godot-wasm-doom">Yes, it can</a>.
+</p>
+
 ## How Do I Build a Wasm Module?
 
 There are many ways in which to build a Wasm module and many programming languages from which to compile. See [Awesome Wasm Langs](https://github.com/appcypher/awesome-wasm-langs) for an idea of the breadth of Wasm support.
