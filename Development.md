@@ -17,3 +17,7 @@ These instructions are tailored to UNIX machines.
 > When building for Godot 3.x, use `target=release` instead of `target=template_release` in the instructions above. Additionally, use `platform=osx` instead of `platform=macos` when building for macOS.
 
 If frequently iterating on the addon using a Godot project, it may help to create a symlink from the Godot project to the compiled addon via `ln -s RELATIVE_PATH_TO_ADDONS addons` from the root directory of your Godot project.
+
+## Changing Runtime
+
+Godot Wasm supports both the [Wasmer](https://wasmer.io/) and [Wasmtime](https://wasmtime.dev/) runtimes. By default, Wasmer is used. To build with a different runtime, supply `wasm_runtime=RUNTIME` (replacing `RUNTIME` with `wasmer` or `wasmtime`) when building the addon.
