@@ -18,6 +18,17 @@ These instructions are tailored to UNIX machines.
 
 If frequently iterating on the addon using a Godot project, it may help to create a symlink from the Godot project to the compiled addon via `ln -s RELATIVE_PATH_TO_ADDONS addons` from the root directory of your Godot project.
 
-## Changing Runtime
+## Runtime Options
 
-Godot Wasm supports both the [Wasmer](https://wasmer.io/) and [Wasmtime](https://wasmtime.dev/) runtimes. By default, Wasmer is used. To build with a different runtime, supply `wasm_runtime=RUNTIME` (replacing `RUNTIME` with `wasmer` or `wasmtime`) when building the addon.
+> [!NOTE]
+> Godot Wasm must be build from source to change the Wasm runtime. If using a prepackaged release of Godot Wasm e.g. from the Godot Asset Library, you're restricted to using the default runtime.
+
+Godot Wasm can be configured to use either the [Wasmer](https://wasmer.io/) or [Wasmtime](https://wasmtime.dev/) WebAssembly runtimes. By default, Wasmer is used. When building as either a Godot addon or module, Godot Wasm can accept the following options to configure the runtime.
+
+Argument | Description
+--|--
+`wasm_runtime` | Either "wasmer" or "wasmtime". Defaults to "wasmer". Determines the WebAssembly runtime used.
+`dowload_runtime` | Boolean option accepting either "yes" or "no" (default). Forces (re)downloading of the runtime library. By default, the library is only downloaded when the *wasmer* or *wasmtime* directory is not found.
+`runtime_version` | The version of the selected WebAssembly runtime used. Must be valid [semver](https://semver.org/).
+
+For example, the following command will build Godot with Godot Wasm as a module using version 12.0.1 of the Wasmtime runtime and forcing a (re)download of the Wasmtime library `scons platform=macos arch=x86_64 target=editor wasm_runtime=wasmtime runtime_version=v12.0.1 download_runtime=yes`.
