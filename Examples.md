@@ -56,7 +56,7 @@ The project can be run either in the Godot editor or via command line with `GODO
 ## Doom Port
 
 <p align="center">
-<img width="688" alt="Screenshot 2024-03-06 at 6 57 44 PM" src="https://github.com/ashtonmeuser/godot-wasm/assets/7253863/4814925b-4108-4ab4-ac75-28fc66cee60d">
+<img width="688" alt="Porting Doom to Godot in 34 Lines of GDScript" src="https://github.com/ashtonmeuser/godot-wasm/assets/7253863/4814925b-4108-4ab4-ac75-28fc66cee60d">
 </p>
 
 
