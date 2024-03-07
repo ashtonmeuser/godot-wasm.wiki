@@ -25,7 +25,7 @@ Godot Wasm implements a basic subset of these interfaces to extend the abilities
 
 ## Can It Run Doom?
 <p align="center">
-<img width="688" alt="Screenshot 2024-03-06 at 7 54 13 PM" src="https://github.com/ashtonmeuser/godot-wasm/assets/7253863/15082050-c32f-42d3-9cdb-ddd361406159">
+<img width="688" alt="Doom Running in Godot via Godot Wasm" src="https://github.com/ashtonmeuser/godot-wasm/assets/7253863/15082050-c32f-42d3-9cdb-ddd361406159">
 </p>
 <p align="center">
 <a href="https://github.com/ashtonmeuser/godot-wasm-doom">Yes, it can</a>.
