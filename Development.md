@@ -18,6 +18,19 @@ These instructions are tailored to UNIX machines.
 
 If frequently iterating on the addon using a Godot project, it may help to create a symlink from the Godot project to the compiled addon via `ln -s RELATIVE_PATH_TO_ADDONS addons` from the root directory of your Godot project.
 
+## Targeting GDExtension and Godot Module
+
+Godot Wasm was built to be used as either a GDExtension addon or a Godot module (see [comparison](https://gist.github.com/stkptr/190c8a3bd174fdb0551f4c44c5af14df)). As such, several quirks and compromises were introduced to the codebase. Generally, these are:
+- Inclusion of build files for both targets, _SConstruct_ and _SCsub_.
+- Use of a definitions file to align the APIs of both targets.
+- Namespace usage (via `NS` define) where it may not be strictly required.
+- Custom error definitions in Godot 3.x branch e.g., `ERR_INVALID_DATA`.
+- Some ugliness in classes where API differs greatly between GDExtension and Godot modules e.g., [WasmMemory](https://github.com/ashtonmeuser/godot-wasm/blob/master/src/wasm-memory.cpp).
+
+For more context, please see [PR#17](https://github.com/ashtonmeuser/godot-wasm/pull/17).
+
+An alternative to this approach may have been to use a dedicated tool e.g., [GDExtension to Module](https://github.com/Ughuuu/gdextension-to-module). The author is open to suggestions and/or PRs on this front.
+
 ## Runtime Options
 
 > [!NOTE]
