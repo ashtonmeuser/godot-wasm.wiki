@@ -22,9 +22,9 @@ If frequently iterating on the addon using a Godot project, it may help to creat
 
 Godot Wasm was built to be used as either a GDExtension addon or a Godot module (see [comparison](https://gist.github.com/stkptr/190c8a3bd174fdb0551f4c44c5af14df)). As such, several quirks and compromises were introduced to the codebase. Generally, these are:
 - Inclusion of build files for both targets, _SConstruct_ and _SCsub_.
-- Use of a definitions file to align the APIs of both targets.
+- Use of a definitions file, [defs.h](https://github.com/ashtonmeuser/godot-wasm/blob/master/src/defs.h), to align the APIs of both targets.
 - Namespace usage (via `NS` define) where it may not be strictly required.
-- Custom error definitions in Godot 3.x branch e.g., `ERR_INVALID_DATA`.
+- Custom error definitions in Godot 3.x branch e.g., `ERR_INVALID_DATA`. Not necessary for Godot 4.x as errors are now aligned.
 - Some ugliness in classes where API differs greatly between GDExtension and Godot modules e.g., [WasmMemory](https://github.com/ashtonmeuser/godot-wasm/blob/master/src/wasm-memory.cpp).
 
 For more context, please see [PR#17](https://github.com/ashtonmeuser/godot-wasm/pull/17).
