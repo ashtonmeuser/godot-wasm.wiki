@@ -36,11 +36,11 @@ An alternative to this approach may have been to use a dedicated tool e.g., [GDE
 > [!NOTE]
 > Godot Wasm must be build from source to change the Wasm runtime. If using a prepackaged release of Godot Wasm e.g. from the Godot Asset Library, you're restricted to using the default runtime.
 
-Godot Wasm can be configured to use either the [Wasmer](https://wasmer.io/) or [Wasmtime](https://wasmtime.dev/) WebAssembly runtimes. By default, Wasmer is used. When building as either a Godot addon or module, Godot Wasm can accept the following options to configure the runtime.
+Godot Wasm can be configured to use either the [Wasmer](https://wasmer.io/) or [Wasmtime](https://wasmtime.dev/) WebAssembly runtimes. By default, Wasmtime is used. When building as either a Godot addon or module, Godot Wasm can accept the following options to configure the runtime.
 
 Argument | Description
 --|--
-`wasm_runtime` | Either "wasmer" or "wasmtime". Defaults to "wasmer". Determines the WebAssembly runtime used.
+`wasm_runtime` | Either "wasmer" or "wasmtime". Defaults to "wasmtime". Determines the WebAssembly runtime used.
 `download_runtime` | Boolean option accepting either "yes" or "no" (default). Forces (re)downloading of the runtime library. By default, the library is only downloaded when the *wasmer* or *wasmtime* directory is not found.
 `runtime_version` | The version of the selected WebAssembly runtime used. Must be valid [semver](https://semver.org/).
 
