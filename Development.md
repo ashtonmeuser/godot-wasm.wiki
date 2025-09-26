@@ -34,7 +34,7 @@ An alternative to this approach may have been to use a dedicated tool e.g., [GDE
 ## Runtime Options
 
 > [!NOTE]
-> Godot Wasm must be build from source to change the Wasm runtime. If using a prepackaged release of Godot Wasm e.g. from the Godot Asset Library, you're restricted to using the default runtime.
+> Godot Wasm must be built from source to change the Wasm runtime. If using a prepackaged release of Godot Wasm e.g. from the Godot Asset Library, you're restricted to using the default runtime.
 
 Godot Wasm can be configured to use either the [Wasmer](https://wasmer.io/) or [Wasmtime](https://wasmtime.dev/) WebAssembly runtimes. By default, Wasmtime is used. When building as either a Godot addon or module, Godot Wasm can accept the following options to configure the runtime.
 
