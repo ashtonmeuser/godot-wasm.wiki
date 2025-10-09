@@ -39,7 +39,6 @@ Return | Method
 
 ### [PackedStringArray](https://docs.godotengine.org/en/stable/classes/class_dictionary.html) extensions
 
-- void extensions ( [PackedStringArray](https://docs.godotengine.org/en/stable/classes/class_packedstringarray.html) update )
 - [PackedStringArray](https://docs.godotengine.org/en/stable/classes/class_packedstringarray.html) get_extensions ()
 
 An array of strings listing enabled extensions that satisfy Wasm module imports.
