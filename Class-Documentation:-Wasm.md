@@ -85,7 +85,3 @@ Returns either a single float or integer.
 Call an exported function of the instantiated Wasm module.
 The `args` argument array must be provided even if no arguments are required.
 Returns either a single float or integer.
-
-### [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html) has_permission ( [String](https://docs.godotengine.org/en/stable/classes/class_string.html) permission )
-
-Checks if the `Wasm` instance has permission for the `permission` argument.
