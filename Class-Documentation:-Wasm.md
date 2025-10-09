@@ -20,7 +20,7 @@ The `Wasm` class holds a reference to an instantiated Wasm modules memory access
 
 Type | Property
 --|--
-[Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html) | [permissions](https://github.com/ashtonmeuser/godot-wasm/wiki/Class-Documentation:-Wasm#dictionary-permissions)
+[Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html) | [extensions](https://github.com/ashtonmeuser/godot-wasm/wiki/Class-Documentation:-Wasm#)
 [WasmMemory](Class-Documentation%3A-WasmMemory) | [memory](https://github.com/ashtonmeuser/godot-wasm/wiki/Class-Documentation:-Wasm#wasmmemory-memory)
 
 
@@ -38,10 +38,10 @@ Return | Method
 
 ## Property Descriptions
 
-### [Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html) permissions
+### [PackedStringArray](https://docs.godotengine.org/en/stable/classes/class_dictionary.html) extensions
 
-- void permissions ( [Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html) update )
-- [Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html) get_permissions ()
+- void extensions ( [PackedStringArray](https://docs.godotengine.org/en/stable/classes/class_packedstringarray.html) update )
+- [PackedStringArray](https://docs.godotengine.org/en/stable/classes/class_packedstringarray.html) get_extensions ()
 
 WASI permissions for the `Wasm` instance.
 
