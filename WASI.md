@@ -18,4 +18,4 @@ Note that some functions are stubbed out to ensure a safer Wasm sandbox while ma
 
 ## Extensions Model
 
-The above WASI import functions are enabled by default via the `wasi_preview1` extension. This can be disabled by removing `wasi_preview1` from the [`Wasm.extensions`](https://github.com/ashtonmeuser/godot-wasm/wiki/Class-Documentation:-Wasm#) array. More extensions may be made available for configuration in the future e.g. WASI Preview 2.
+The above WASI import functions are enabled by default via the `wasi_preview1` extension. This can be disabled by removing `wasi_preview1` from the [`Wasm.extensions`](https://github.com/ashtonmeuser/godot-wasm/wiki/Class-Documentation:-Wasm#packedstringarray-extensions) array. More extensions may be made available for configuration in the future e.g. WASI Preview 2.
