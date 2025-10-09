@@ -34,7 +34,6 @@ Return | Method
 [Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html) | [inspect](https://github.com/ashtonmeuser/godot-wasm/wiki/Class-Documentation:-Wasm#dictionary-inspect-) ()
 [Variant](https://docs.godotengine.org/en/stable/classes/class_variant.html#class-variant) | [global](https://github.com/ashtonmeuser/godot-wasm/wiki/Class-Documentation:-Wasm#variant-global--string-name-) ( [String](https://docs.godotengine.org/en/stable/classes/class_string.html) name )
 [Variant](https://docs.godotengine.org/en/stable/classes/class_variant.html#class-variant) | [function](https://github.com/ashtonmeuser/godot-wasm/wiki/Class-Documentation:-Wasm#variant-function--string-name-array-args-) ( [String](https://docs.godotengine.org/en/stable/classes/class_string.html) name, [Array](https://docs.godotengine.org/en/stable/classes/class_array.html) args )
-[bool](https://docs.godotengine.org/en/stable/classes/class_bool.html) | [has_permission](https://github.com/ashtonmeuser/godot-wasm/wiki/Class-Documentation:-Wasm#bool-has_permission--string-permission-) ( [String](https://docs.godotengine.org/en/stable/classes/class_string.html) permission )
 
 ## Property Descriptions
 
@@ -43,7 +42,7 @@ Return | Method
 - void extensions ( [PackedStringArray](https://docs.godotengine.org/en/stable/classes/class_packedstringarray.html) update )
 - [PackedStringArray](https://docs.godotengine.org/en/stable/classes/class_packedstringarray.html) get_extensions ()
 
-WASI permissions for the `Wasm` instance.
+An array of strings listing enabled extensions that satisfy Wasm module imports.
 
 ### [WasmMemory](Class-Documentation%3A-WasmMemory) memory
 
