@@ -16,15 +16,6 @@ Information regarding specific WASI import functions can be found in the WASI sp
 
 Note that some functions are stubbed out to ensure a safer Wasm sandbox while maintaining compatibility. For example, Wasm modules are intentionally unable to access environment variables using `wasi_snapshot_preview1.environ_sizes_get` which simply reports no accessible environment variables.
 
-## Permission Model
+## Extensions Model
 
-The above WASI import functions are enabled by default but can be configured using the [`Wasm.permissions`](https://github.com/ashtonmeuser/godot-wasm/wiki/Class-Documentation:-Wasm#dictionary-permissions) dictionary. The following permissions can be set to toggle functionality of default WASI functions.
-- `print`
-- `time`
-- `random`
-- `args`
-- `exit`
-
-Permissions can be queried using `wasm.has_permission(PERMISSION)` (replacing `PERMISSION` with the relevant permission string e.g. `print`) and set using an update dictionary `wasm.permission = { 'print': false }`.
-
-Note that an error is reported if a module attempts to access a WASI import function whose permission is disabled.
+The above WASI import functions are enabled by default via the `wasi_preview1` extension. This can be disabled by removing `wasi_preview1` from the [`Wasm.extensions`](https://github.com/ashtonmeuser/godot-wasm/wiki/Class-Documentation:-Wasm#) array. More extensions may be made available for configuration in the future e.g. WASI Preview 2.
