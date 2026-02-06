@@ -18,6 +18,19 @@ These instructions are tailored to UNIX machines.
 
 If frequently iterating on the addon using a Godot project, it may help to create a symlink from the Godot project to the compiled addon via `ln -s RELATIVE_PATH_TO_ADDONS addons` from the root directory of your Godot project.
 
+## IDE Setup
+
+Depending on your IDE and C++ linter, you may need to add include files. These should include the following:
+- godot-cpp/gdextension/
+- godot-cpp/include/
+- wasmer/include/
+- wasmtime/include/
+- godot-cpp/gen/include/
+- godot-cpp/gen/include/godot_cpp/
+- extensions
+
+Alternatively, you may need to generate a compilation database e.g. for clangd. This can be done by running `scons db` from the root of the Godot Wasm project.
+
 ## Targeting GDExtension and Godot Module
 
 Godot Wasm was built to be used as either a GDExtension addon or a Godot module (see [comparison](https://gist.github.com/stkptr/190c8a3bd174fdb0551f4c44c5af14df)). As such, several quirks and compromises were introduced to the codebase. Generally, these are:
